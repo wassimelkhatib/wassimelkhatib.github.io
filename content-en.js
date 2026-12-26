@@ -222,9 +222,9 @@
   en(S.languages.tools, "Word, PowerPoint, Moodle, Google Classroom, Zoom.");
 
   /* ---------- Actualités ---------- */
-  if (S.news && S.news[4]) {
-    en(S.news[4].title, "Chapter published on forty years of assessment in Lebanon");
-    en(S.news[4].text, "Co-authored with Patricia Azoury, in Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).");
+  if (S.news && S.news[5]) {
+    en(S.news[5].title, "Chapter published on forty years of assessment in Lebanon");
+    en(S.news[5].text, "Co-authored with Patricia Azoury, in Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).");
   }
 if (S.news && S.news[0]) {
   en(S.news[0].title, "ADMEE-Europe conference in Ouarzazate – 27-29 January 2027");
@@ -241,6 +241,11 @@ if (S.news && S.news[2]) {
   if (S.news[2].link) en(S.news[2].link.label, "See the IREDU post");
 }
 if (S.news && S.news[3]) {
-  en(S.news[3].title, "ADMEE-Lebanon National Day – December 5, 2026");
-  en(S.news[3].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
+  en(S.news[3].title, "Seminar on the new Lebanese curricula – LIU, December 2026");
+  en(S.news[3].text, "For the second time, I was a guest speaker at the Lebanese International University (LIU), alongside the President of the CRDP and fellow experts, at a seminar on the new Lebanese school curricula and on how higher education is preparing for these changes.");
+  if (S.news[3].link) en(S.news[3].link.label, "See the post");
+}
+if (S.news && S.news[4]) {
+  en(S.news[4].title, "ADMEE-Lebanon National Day – December 5, 2026");
+  en(S.news[4].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
 }})();

@@ -396,6 +396,19 @@ window.SITE = {
   }
 },
 {
+  date: "2026-12",
+  image: "seminaire-liu-2026.jpg",
+  link: { url: "https://www.linkedin.com/feed/update/urn:li:activity:7535467422124961792/", label: { fr: "Voir la publication", ar: "الاطّلاع على المنشور" } },
+  title: {
+    fr: "Séminaire sur les nouveaux programmes libanais – LIU, décembre 2026",
+    ar: "ندوة حول المناهج اللبنانية الجديدة – الجامعة اللبنانية الدولية (LIU)، كانون الأول (ديسمبر) 2026"
+  },
+  text: {
+    fr: "Pour la deuxième fois, je suis intervenu comme conférencier à l’Université libanaise internationale (LIU), aux côtés de la présidente du CRDP et de collègues experts, lors d’un séminaire consacré aux nouveaux programmes scolaires libanais et à la préparation de l’enseignement supérieur à ces évolutions.",
+    ar: "للمرّة الثانية، شاركتُ محاضرًا في الجامعة اللبنانية الدولية (LIU)، برفقة رئيسة المركز التربوي للبحوث والإنماء ونخبة من الزملاء الخبراء، في ندوة تناولت المناهج اللبنانية الجديدة وجاهزية التعليم الجامعي لمواكبة مستجدّاتها."
+  }
+},
+{
   date: "2026-11",
 image: "carte-journee-nationale-2026.jpg",
   title: {
