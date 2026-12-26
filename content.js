@@ -383,6 +383,19 @@ window.SITE = {
   }
 },
 {
+  date: "2026-12",
+  image: "iredu-dijon-2026.jpg",
+  link: { url: "https://www.linkedin.com/feed/update/urn:li:share:7538965203540021248/", label: { fr: "Voir la publication de l’IREDU", ar: "الاطّلاع على منشور معهد IREDU" } },
+  title: {
+    fr: "Séjour de recherche à l’IREDU, Dijon – décembre 2026",
+    ar: "إقامة بحثية في معهد IREDU، ديجون – كانون الأول (ديسمبر) 2026"
+  },
+  text: {
+    fr: "Du 13 au 17 décembre 2026, j’ai été accueilli avec Patricia Azoury à l’Université Bourgogne Europe, dans le cadre du programme franco-libanais PHC CEDRE. Nous avons poursuivi notre travail commun sur les compétences transversales dites « 6C » et préparé notre symposium pour le colloque de l’ADMEE-Europe à Ouarzazate. J’ai également été rapporteur dans un jury de thèse. (Photo : IREDU)",
+    ar: "من 13 إلى 17 كانون الأول (ديسمبر) 2026، استضافتني جامعة بورغونيا أوروبا مع باتريسيا عزوري، في إطار البرنامج الفرنسي – اللبناني PHC CEDRE. وقد تابعنا عملنا المشترك حول الكفايات المستعرضة المعروفة بـ«الكفايات الستّ» (6C)، وحضّرنا ندوتنا لمؤتمر ADMEE-Europe في ورزازات. كما شاركتُ مقرّرًا في لجنة مناقشة أطروحة دكتوراه. (الصورة: IREDU)"
+  }
+},
+{
   date: "2026-11",
 image: "carte-journee-nationale-2026.jpg",
   title: {

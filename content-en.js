@@ -222,9 +222,9 @@
   en(S.languages.tools, "Word, PowerPoint, Moodle, Google Classroom, Zoom.");
 
   /* ---------- Actualités ---------- */
-  if (S.news && S.news[3]) {
-    en(S.news[3].title, "Chapter published on forty years of assessment in Lebanon");
-    en(S.news[3].text, "Co-authored with Patricia Azoury, in Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).");
+  if (S.news && S.news[4]) {
+    en(S.news[4].title, "Chapter published on forty years of assessment in Lebanon");
+    en(S.news[4].text, "Co-authored with Patricia Azoury, in Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).");
   }
 if (S.news && S.news[0]) {
   en(S.news[0].title, "ADMEE-Europe conference in Ouarzazate – 27-29 January 2027");
@@ -236,6 +236,11 @@ if (S.news && S.news[1]) {
   en(S.news[1].text, "For the National Association of Teachers of French in Lebanon (ANEFL), I am leading an online training workshop entitled “Integrating 21st-century skills into teachers’ professional development”, on Monday 28 and Tuesday 29 December 2026, from 6:00 pm to 8:00 pm (Beirut time), on Zoom. Online registration until 2:00 pm on 28 December: forms.gle/Y2xnjpyfhjnAtsN66");
 }
 if (S.news && S.news[2]) {
-  en(S.news[2].title, "ADMEE-Lebanon National Day – December 5, 2026");
-  en(S.news[2].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
+  en(S.news[2].title, "Research stay at IREDU, Dijon – December 2026");
+  en(S.news[2].text, "From 13 to 17 December 2026, Patricia Azoury and I were hosted by the Université Bourgogne Europe, as part of the French-Lebanese PHC CEDRE programme. We continued our joint work on the transversal competencies known as the “6 Cs” and prepared our symposium for the ADMEE-Europe conference in Ouarzazate. I also served as a reviewer (rapporteur) on a doctoral thesis committee. (Photo: IREDU)");
+  if (S.news[2].link) en(S.news[2].link.label, "See the IREDU post");
+}
+if (S.news && S.news[3]) {
+  en(S.news[3].title, "ADMEE-Lebanon National Day – December 5, 2026");
+  en(S.news[3].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
 }})();
