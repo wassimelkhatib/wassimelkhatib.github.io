@@ -358,7 +358,18 @@ window.SITE = {
   /* Exemple :
      { date: "2026-11-02", title: { fr: "Titre", ar: "العنوان" }, text: { fr: "…", ar: "…" } } */
   news: [
-    { date: "2026-01", title: { fr: "Parution d’un chapitre sur quarante ans d’évolution de l’évaluation au Liban", ar: "صدور فصل حول أربعين عامًا من تطوّر التقويم في لبنان" }, text: { fr: "Avec Patricia Azoury, dans Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).", ar: "بالاشتراك مع باتريسيا عزوري، في كتاب «التقويم في التربية والتدريب: ركائز وآفاق» (منشورات ADMEE)." } },
+{
+  date: "2026-12",
+  image: "atelier-anefl-2026.jpg",
+  title: {
+    fr: "Atelier de l’ANEFL en ligne – 28 et 29 décembre 2026",
+    ar: "ورشة تدريبية عن بُعد مع ANEFL – 28 و29 كانون الأول (ديسمبر) 2026"
+  },
+  text: {
+    fr: "J’anime pour l’Association nationale des enseignants de français du Liban (ANEFL) un atelier de formation en ligne intitulé « Intégrer les compétences du XXIᵉ siècle dans le développement professionnel des enseignants », les lundi 28 et mardi 29 décembre 2026, de 18 h à 20 h (heure de Beyrouth), sur Zoom. Inscription en ligne jusqu’au 28 décembre à 14 h : forms.gle/Y2xnjpyfhjnAtsN66",
+    ar: "أقدّم مع الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL) ورشة تدريبية عن بُعد بعنوان «إدماج كفايات القرن الحادي والعشرين في التطوير المهني للمعلمين»، يومَي الاثنين 28 والثلاثاء 29 كانون الأول (ديسمبر) 2026، من الساعة 18:00 إلى 20:00 (بتوقيت بيروت)، عبر منصة Zoom. التسجيل عبر الإنترنت حتى الساعة 14:00 من يوم 28 كانون الأول: forms.gle/Y2xnjpyfhjnAtsN66"
+  }
+},
 {
   date: "2026-11",
 image: "carte-journee-nationale-2026.jpg",
@@ -370,6 +381,7 @@ image: "carte-journee-nationale-2026.jpg",
     fr: "La section libanaise de l’ADMEE-Europe a tenu sa Journée nationale le samedi 5 décembre 2026, de 9 h à 13 h, à l’Auditorium Jean El Hawa de l’Université Saint-Esprit de Kaslik (USEK), sur le thème « Penser les feedbacks à l’ère de l’IA générative : une équation complexe à résoudre ». J’ai eu le plaisir de participer à son organisation, en collaboration avec l’Institut français du Liban.",
     ar: "عُقد اللقاء العلمي السنوي للفرع اللبناني في ADMEE-Europe يوم السبت 5 كانون الأول (ديسمبر) 2026، من الساعة 9:00 إلى 13:00، في قاعة جان الحوّا في جامعة الروح القدس – الكسليك (USEK)، حول موضوع: «التفكير في التغذية الراجعة في عصر الذكاء الاصطناعي التوليدي: معادلة معقّدة تنتظر الحلّ». وقد سرّني أن أشارك في تنظيمه، بالتعاون مع المعهد الفرنسي في لبنان."
   }
-}
+},
+    { date: "2026-01", title: { fr: "Parution d’un chapitre sur quarante ans d’évolution de l’évaluation au Liban", ar: "صدور فصل حول أربعين عامًا من تطوّر التقويم في لبنان" }, text: { fr: "Avec Patricia Azoury, dans Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).", ar: "بالاشتراك مع باتريسيا عزوري، في كتاب «التقويم في التربية والتدريب: ركائز وآفاق» (منشورات ADMEE)." } }
   ]
 };
