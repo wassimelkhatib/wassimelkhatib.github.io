@@ -223,15 +223,19 @@
   en(S.languages.tools, "Word, PowerPoint, Moodle, Google Classroom, Zoom.");
 
   /* ---------- Actualités ---------- */
-  if (S.news && S.news[2]) {
-    en(S.news[2].title, "Chapter published on forty years of assessment in Lebanon");
-    en(S.news[2].text, "Co-authored with Patricia Azoury, in Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).");
+  if (S.news && S.news[3]) {
+    en(S.news[3].title, "Chapter published on forty years of assessment in Lebanon");
+    en(S.news[3].text, "Co-authored with Patricia Azoury, in Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).");
   }
 if (S.news && S.news[0]) {
-  en(S.news[0].title, "ANEFL online workshop – December 28 and 29, 2026");
-  en(S.news[0].text, "For the National Association of Teachers of French in Lebanon (ANEFL), I am leading an online training workshop entitled “Integrating 21st-century skills into teachers’ professional development”, on Monday 28 and Tuesday 29 December 2026, from 6:00 pm to 8:00 pm (Beirut time), on Zoom. Online registration until 2:00 pm on 28 December: forms.gle/Y2xnjpyfhjnAtsN66");
+  en(S.news[0].title, "ADMEE-Europe conference in Ouarzazate – 27-29 January 2027");
+  en(S.news[0].text, "I will take part in the 38th ADMEE-Europe conference, “Assessment in a changing world: frames of reference, practices, tensions and challenges”, in Ouarzazate (Morocco), and I am a member of its scientific committee. I will give two papers, in two symposia: one on assessing the “6 Cs” at university, within the French-Lebanese research programme on transversal competencies; the other on the evaluation of Lebanese schools in a context of crisis, within a symposium on evaluation and school quality development. Conference website: maarifcentre.org/admee2027");
 }
 if (S.news && S.news[1]) {
-  en(S.news[1].title, "ADMEE-Lebanon National Day – December 5, 2026");
-  en(S.news[1].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
+  en(S.news[1].title, "ANEFL online workshop – December 28 and 29, 2026");
+  en(S.news[1].text, "For the National Association of Teachers of French in Lebanon (ANEFL), I am leading an online training workshop entitled “Integrating 21st-century skills into teachers’ professional development”, on Monday 28 and Tuesday 29 December 2026, from 6:00 pm to 8:00 pm (Beirut time), on Zoom. Online registration until 2:00 pm on 28 December: forms.gle/Y2xnjpyfhjnAtsN66");
+}
+if (S.news && S.news[2]) {
+  en(S.news[2].title, "ADMEE-Lebanon National Day – December 5, 2026");
+  en(S.news[2].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
 }})();
