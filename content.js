@@ -359,13 +359,15 @@ window.SITE = {
   news: [
 {
   date: "2027-01",
+  image: "colloque-admee-2027.jpg",
+  link: { url: "https://maarifcentre.org/admee2027/", label: { fr: "Voir le site du colloque", ar: "زيارة موقع المؤتمر" } },
   title: {
     fr: "Colloque de l’ADMEE-Europe à Ouarzazate – 27-29 janvier 2027",
     ar: "المؤتمر الثامن والثلاثون لـ ADMEE-Europe في ورزازات – 27-29 كانون الثاني (يناير) 2027"
   },
   text: {
-    fr: "Je participerai au 38e colloque de l’ADMEE-Europe, « Évaluer dans un monde en transformation : cadres de référence, pratiques, tensions et enjeux », à Ouarzazate (Maroc), dont je suis membre du comité scientifique. J’y présenterai deux communications, dans deux symposiums : l’une sur l’évaluation des « 6C » à l’université (« Penser, enseigner et évaluer les compétences transversales à l’université : un programme de recherche franco-libanais sur les “6C” »), l’autre sur l’évaluation des établissements scolaires libanais en contexte de crise (« L’évaluation au cœur du développement de la qualité des établissements scolaires : oui mais à quelles conditions ? »). Site du colloque : maarifcentre.org/admee2027",
-    ar: "أشارك في المؤتمر الثامن والثلاثين لـ ADMEE-Europe، «التقويم في عالم متحوّل: الأطر المرجعية والممارسات والتوترات والرهانات»، في ورزازات (المغرب)، وأنا عضو في لجنته العلمية. وأقدّم فيه مداخلتين ضمن ندوتين: الأولى حول تقويم «الكفايات الستّ» (6C) في الجامعة، ضمن ندوة برنامج البحث الفرنسي – اللبناني حول الكفايات المستعرضة؛ والثانية حول تقويم المؤسسات المدرسية اللبنانية في سياق الأزمة، ضمن ندوة عن دور التقويم في تطوير جودة المؤسسات المدرسية. موقع المؤتمر: maarifcentre.org/admee2027"
+    fr: "Je participerai au 38e colloque de l’ADMEE-Europe, « Évaluer dans un monde en transformation : cadres de référence, pratiques, tensions et enjeux », à Ouarzazate (Maroc), dont je suis membre du comité scientifique. J’y présenterai deux communications, dans deux symposiums : l’une sur l’évaluation des « 6C » à l’université (« Penser, enseigner et évaluer les compétences transversales à l’université : un programme de recherche franco-libanais sur les “6C” »), l’autre sur l’évaluation des établissements scolaires libanais en contexte de crise (« L’évaluation au cœur du développement de la qualité des établissements scolaires : oui mais à quelles conditions ? »).",
+    ar: "أشارك في المؤتمر الثامن والثلاثين لـ ADMEE-Europe، «التقويم في عالم متحوّل: الأطر المرجعية والممارسات والتوترات والرهانات»، في ورزازات (المغرب)، وأنا عضو في لجنته العلمية. وأقدّم فيه مداخلتين ضمن ندوتين: الأولى حول تقويم «الكفايات الستّ» (6C) في الجامعة، ضمن ندوة برنامج البحث الفرنسي – اللبناني حول الكفايات المستعرضة؛ والثانية حول تقويم المؤسسات المدرسية اللبنانية في سياق الأزمة، ضمن ندوة عن دور التقويم في تطوير جودة المؤسسات المدرسية."
   }
 },
 {

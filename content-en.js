@@ -228,7 +228,8 @@
   }
 if (S.news && S.news[0]) {
   en(S.news[0].title, "ADMEE-Europe conference in Ouarzazate – 27-29 January 2027");
-  en(S.news[0].text, "I will take part in the 38th ADMEE-Europe conference, “Assessment in a changing world: frames of reference, practices, tensions and challenges”, in Ouarzazate (Morocco), and I am a member of its scientific committee. I will give two papers, in two symposia: one on assessing the “6 Cs” at university, within the French-Lebanese research programme on transversal competencies; the other on the evaluation of Lebanese schools in a context of crisis, within a symposium on evaluation and school quality development. Conference website: maarifcentre.org/admee2027");
+  en(S.news[0].text, "I will take part in the 38th ADMEE-Europe conference, “Assessment in a changing world: frames of reference, practices, tensions and challenges”, in Ouarzazate (Morocco), and I am a member of its scientific committee. I will give two papers, in two symposia: one on assessing the “6 Cs” at university, within the French-Lebanese research programme on transversal competencies; the other on the evaluation of Lebanese schools in a context of crisis, within a symposium on evaluation and school quality development.");
+  if (S.news[0].link) en(S.news[0].link.label, "Visit the conference website");
 }
 if (S.news && S.news[1]) {
   en(S.news[1].title, "ANEFL online workshop – December 28 and 29, 2026");
