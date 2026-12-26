@@ -78,7 +78,6 @@
   /* ---------- Communications ---------- */
   var T = S.talks;
   var tl = [
-    ["Ouarzazate, Maroc", "Ouarzazate, Morocco", "27-29 January 2027 (upcoming)"],
     ["Université du Luxembourg", "University of Luxembourg", "8-10 January 2025"],
     ["Braga, Portugal", "Braga, Portugal", "24-26 January 2024"],
     ["Mons, Belgique", "Mons, Belgium", "3-5 April 2023"],

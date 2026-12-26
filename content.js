@@ -214,7 +214,6 @@ window.SITE = {
 
   /* ---------- Communications et colloques ---------- */
   talks: [
-    { year: 2027, title: "38e colloque de l’ADMEE-Europe — Évaluer dans un monde en transformation : cadres de référence, pratiques, tensions et enjeux", place: { fr: "Ouarzazate, Maroc", ar: "ورزازات، المغرب" }, date: { fr: "27-29 janvier 2027 (à venir)", ar: "27-29 كانون الثاني 2027 (قريبًا)" } },
     { year: 2025, title: "36e colloque de l’ADMEE-Europe — Paradoxes de l’innovation en évaluation au 21e siècle", place: { fr: "Université du Luxembourg", ar: "جامعة لوكسمبورغ" }, date: { fr: "8-10 janvier 2025", ar: "8-10 كانون الثاني 2025" } },
     { year: 2024, title: "35e colloque de l’ADMEE-Europe — L’évaluation face aux défis de la diversité et de l’inclusion : entre normes et différenciations", place: { fr: "Braga, Portugal", ar: "براغا، البرتغال" }, date: { fr: "24-26 janvier 2024", ar: "24-26 كانون الثاني 2024" } },
     { year: 2023, title: "34e colloque international de l’ADMEE-Europe — Évaluer les apprentissages : continuités et ruptures", place: { fr: "Mons, Belgique", ar: "مونس، بلجيكا" }, date: { fr: "3-5 avril 2023", ar: "3-5 نيسان 2023" } },
