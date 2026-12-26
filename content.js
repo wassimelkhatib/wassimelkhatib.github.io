@@ -19,7 +19,7 @@ window.SITE = {
     },
     tagline: {
       fr: "Curricula et référentiels de compétences · Évaluation · Formation des enseignants",
-      ar: "المناهج ومرجعيات الكفايات · التقويم · تكوين المعلمين"
+      ar: "المناهج ومرجعيات الكفايات · التقويم · تدريب المعلمين"
     },
     initials: "WK",       // lettres du monogramme (si pas de photo)
     photo: "photo.jpg",            // ex. "photo.jpg" (déposez l'image à côté de index.html). Vide = monogramme.
@@ -82,7 +82,7 @@ window.SITE = {
       write: "Écrire un courriel",
       present: "présent",
       cl: { pro: "Courriel professionnel", perso: "Courriel personnel", landline: "Téléphone fixe", mobile: "Téléphone mobile", postal: "Adresse postale", show: "Afficher" },
-      updated: "Site mis à jour en novembre 2026",
+      updated: "Site mis à jour en décembre 2026",
       profiles: "Profils académiques",
       types: {
         article: "Articles de revues",
@@ -115,7 +115,7 @@ window.SITE = {
       career: "المسار",
       degrees: "الشهادات والرتب",
       positions: "الوظائف والخبرات",
-      training: "التكوينات المتابَعة",
+      training: "الدورات التدريبية المتابَعة",
       roles: "المسؤوليات والشبكات",
       languages: "اللغات والأدوات",
       news: "المستجدات",
@@ -124,7 +124,7 @@ window.SITE = {
       write: "إرسال بريد إلكتروني",
       present: "حتى اليوم",
       cl: { pro: "البريد المهني", perso: "البريد الشخصي", landline: "الهاتف الثابت", mobile: "الهاتف المحمول", postal: "العنوان البريدي", show: "إظهار" },
-      updated: "آخر تحديث للموقع: تشرين الثاني 2026",
+      updated: "آخر تحديث للموقع: كانون الأول 2026",
       profiles: "الملفات الأكاديمية",
       types: {
         article: "مقالات في مجلات",
@@ -146,7 +146,7 @@ window.SITE = {
       "Je suis premier délégué de l’ADMEE-Liban, section libanaise de l’Association pour le Développement des Méthodologies d’Évaluation en Éducation."
     ],
     ar: [
-      "أنا بروفيسور في علوم التربية في الجامعة اللبنانية (كلية التربية). تتناول أعمالي بناء المناهج ومرجعيات الكفايات، والتقويم (تقويم التعلّمات والبرامج والتدريس)، وتكوين المعلمين.",
+      "أنا بروفيسور في علوم التربية في الجامعة اللبنانية (كلية التربية). تتناول أعمالي بناء المناهج ومرجعيات الكفايات، والتقويم (تقويم التعلّمات والبرامج والتدريس)، وتدريب المعلمين.",
       "حصلتُ على دكتوراه في علوم التربية من جامعة إكس – مرسيليا الأولى (2009، بتقدير مشرّف جدًا مع تهنئة لجنة المناقشة)، وخصّصتُ أطروحتي لإرساء المقاربة بالكفايات في تعلّم اللغة الفرنسية في لبنان. توليتُ إدارة كلية التربية – الفرع الأول (2017-2019)، وعملتُ أمينًا عامًا للمنظومة الوطنية للتقويم (2012-2014)، وشاركتُ في إعداد المنهج الوطني اللبناني الجديد (2022-2026).",
       "أنا المندوب الأول لـ ADMEE-لبنان، الفرع اللبناني للجمعية من أجل تطوير منهجيات التقويم في التربية."
     ]
@@ -169,7 +169,7 @@ window.SITE = {
       }
     },
     {
-      title: { fr: "Formation des enseignants et pédagogie universitaire", ar: "تكوين المعلمين والبيداغوجيا الجامعية" },
+      title: { fr: "Formation des enseignants et pédagogie universitaire", ar: "تدريب المعلمين والبيداغوجيا الجامعية" },
       text: {
         fr: "Portfolio, recherche-action et mémoires professionnels ; supervision pédagogique ; développement professionnel des enseignants du supérieur.",
         ar: "ملف الإنجاز (البورتفوليو)، والبحث الإجرائي، والمذكرات المهنية؛ الإشراف التربوي؛ التنمية المهنية لأساتذة التعليم العالي."
@@ -179,7 +179,7 @@ window.SITE = {
       title: { fr: "Didactique du français (FLS, FLE) et numérique éducatif", ar: "ديداكتيك اللغة الفرنسية والتقنيات الرقمية في التربية" },
       text: {
         fr: "Enseignement du français comme langue seconde et étrangère, perspective actionnelle, grammaire pour arabophones ; usage du numérique dans l’enseignement et l’évaluation.",
-        ar: "تعليم الفرنسية لغةً ثانية وأجنبية، والمقاربة الفعلية، وقواعد الفرنسية للناطقين بالعربية؛ توظيف التقنيات الرقمية في التعليم والتقويم."
+        ar: "تعليم الفرنسية لغةً ثانية وأجنبية، والمقاربة الفعلية (القائمة على إنجاز المهام)، وقواعد الفرنسية للناطقين بالعربية؛ توظيف التقنيات الرقمية في التعليم والتقويم."
       }
     }
   ],
@@ -214,6 +214,7 @@ window.SITE = {
 
   /* ---------- Communications et colloques ---------- */
   talks: [
+    { year: 2027, title: "38e colloque de l’ADMEE-Europe — Évaluer dans un monde en transformation : cadres de référence, pratiques, tensions et enjeux", place: { fr: "Ouarzazate, Maroc", ar: "ورزازات، المغرب" }, date: { fr: "27-29 janvier 2027 (à venir)", ar: "27-29 كانون الثاني 2027 (قريبًا)" } },
     { year: 2025, title: "36e colloque de l’ADMEE-Europe — Paradoxes de l’innovation en évaluation au 21e siècle", place: { fr: "Université du Luxembourg", ar: "جامعة لوكسمبورغ" }, date: { fr: "8-10 janvier 2025", ar: "8-10 كانون الثاني 2025" } },
     { year: 2024, title: "35e colloque de l’ADMEE-Europe — L’évaluation face aux défis de la diversité et de l’inclusion : entre normes et différenciations", place: { fr: "Braga, Portugal", ar: "براغا، البرتغال" }, date: { fr: "24-26 janvier 2024", ar: "24-26 كانون الثاني 2024" } },
     { year: 2023, title: "34e colloque international de l’ADMEE-Europe — Évaluer les apprentissages : continuités et ruptures", place: { fr: "Mons, Belgique", ar: "مونس، بلجيكا" }, date: { fr: "3-5 avril 2023", ar: "3-5 نيسان 2023" } },
@@ -268,17 +269,18 @@ window.SITE = {
     {
       group: { fr: "Enseignement supérieur et recherche", ar: "التعليم العالي والبحث" },
       items: [
+        { period: { fr: "2026", ar: "2026" }, role: { fr: "Membre de l’équipe libanaise d’un projet de recherche franco-libanais sur les « 6 C »", ar: "عضو في الفريق اللبناني لمشروع بحث فرنسي – لبناني حول «الكفايات الستّ» (6C)" }, org: { fr: "Programme PHC CEDRE — Institut de recherche sur l’éducation (IREDU), Université Bourgogne Europe, Dijon", ar: "برنامج PHC CEDRE — معهد البحث في التربية (IREDU)، جامعة بورغونيا أوروبا، ديجون" }, text: { fr: "Projet « Quelles définitions, représentations et évaluations des compétences transversales à l’université ? Les leçons d’une comparaison Liban-France sur les “6 C” ».", ar: "مشروع يتناول تعريفات الكفايات المستعرضة في الجامعة وتمثّلاتها وتقويمها، من خلال مقارنة بين لبنان وفرنسا." } },
         { period: { fr: "2014 – présent", ar: "2014 – حتى اليوم" }, role: { fr: "Professeur titulaire en Sciences de l’Éducation", ar: "أستاذ متفرغ في علوم التربية" }, org: { fr: "Université Libanaise, Faculté de Pédagogie", ar: "الجامعة اللبنانية، كلية التربية" }, text: { fr: "Enseignement dans plusieurs cursus, recherche et encadrement de recherches ; coordination du master Supervision pédagogique (2015-2017).", ar: "تدريس في عدة مسارات، وبحث وإشراف على الأبحاث؛ تنسيق ماستر الإشراف التربوي (2015-2017)." } },
-        { period: { fr: "2009 – 2014", ar: "2009 – 2014" }, role: { fr: "Professeur vacataire en Sciences de l’Éducation", ar: "أستاذ متعاقد في علوم التربية" }, org: { fr: "Université Libanaise ; Université Saint-Joseph", ar: "الجامعة اللبنانية؛ جامعة القديس يوسف" }, text: { fr: "Enseignement (diplôme universitaire en pédagogie universitaire, master, doctorat), élaboration de programmes et de référentiels de compétences, formation des enseignants ; délégué des enseignants.", ar: "تدريس (دبلوم البيداغوجيا الجامعية، ماستر، دكتوراه)، وإعداد برامج ومرجعيات كفايات، وتكوين المعلمين؛ مندوب الأساتذة." } }
+        { period: { fr: "2009 – 2014", ar: "2009 – 2014" }, role: { fr: "Professeur vacataire en Sciences de l’Éducation", ar: "أستاذ متعاقد في علوم التربية" }, org: { fr: "Université Libanaise ; Université Saint-Joseph", ar: "الجامعة اللبنانية؛ جامعة القديس يوسف" }, text: { fr: "Enseignement (diplôme universitaire en pédagogie universitaire, master, doctorat), élaboration de programmes et de référentiels de compétences, formation des enseignants ; délégué des enseignants.", ar: "تدريس (دبلوم البيداغوجيا الجامعية، ماستر، دكتوراه)، وإعداد برامج ومرجعيات كفايات، وتدريب المعلمين؛ مندوب الأساتذة." } }
       ]
     },
     {
       group: { fr: "Direction et gouvernance", ar: "الإدارة والحَوكمة" },
       items: [
-        { period: { fr: "2017 – 2019", ar: "2017 – 2019" }, role: { fr: "Directeur de la Faculté de Pédagogie – Section 1", ar: "عميد كلية التربية – الفرع الأول" }, org: { fr: "Université Libanaise, Beyrouth", ar: "الجامعة اللبنانية، بيروت" }, text: { fr: "Missions pédagogiques, administratives et sociales ; enseignement et coordination.", ar: "مهام تربوية وإدارية واجتماعية؛ تدريس وتنسيق." } },
-        { period: { fr: "2012 – 2014", ar: "2012 – 2014" }, role: { fr: "Secrétaire général du Dispositif National d’Évaluation", ar: "أمين عام المنظومة الوطنية للتقويم" }, org: { fr: "Ministère de l’Éducation et de l’Enseignement supérieur et Organisation internationale de la Francophonie (OIF)", ar: "وزارة التربية والتعليم العالي ومنظمة الفرنكوفونية الدولية" }, text: { fr: "Gestion administrative et enquêtes à l’échelle nationale.", ar: "إدارة إدارية وإجراء مسوح على المستوى الوطني." } },
-        { period: { fr: "2001 – 2005", ar: "2001 – 2005" }, role: { fr: "Directeur d’une école à programmes français", ar: "مدير مدرسة تعتمد البرامج الفرنسية" }, org: { fr: "Shouf National College (section française), Baakline", ar: "كلية الشوف الوطنية (القسم الفرنسي)، بعقلين" }, text: { fr: "Mise en place des programmes français ; principale réalisation : homologation de l’école primaire et du collège après avis favorable de l’AEFE.", ar: "إرساء البرامج الفرنسية؛ أبرز الإنجازات: نيل معادلة المرحلة الابتدائية والمتوسطة بعد رأي إيجابي من وكالة التعليم الفرنسي في الخارج (AEFE)." } },
-        { period: { fr: "1996 – 2001", ar: "1996 – 2001" }, role: { fr: "Directeur d’une école à programmes libanais", ar: "مدير مدرسة تعتمد البرامج اللبنانية" }, org: { fr: "École Irfan de Hasbaya (établissement de 5 antennes, plus de 3 000 élèves)", ar: "مدرسة عرفان – حاصبيا (مؤسسة من 5 فروع وأكثر من 3000 تلميذ)" }, text: { fr: "Gestion administrative et pédagogique, animation des équipes, coordination de l’enseignement du français dans l’ensemble des antennes ; taux de réussite élevés aux examens nationaux.", ar: "إدارة إدارية وتربوية، وتنشيط الفرق التربوية، وتنسيق تعليم الفرنسية في مختلف الفروع؛ نسب نجاح مرتفعة في الامتحانات الرسمية." } }
+        { period: { fr: "2017 – 2019", ar: "2017 – 2019" }, role: { fr: "Directeur de la Faculté de Pédagogie – Section 1", ar: "مدير كلية التربية – الفرع الأول" }, org: { fr: "Université Libanaise, Beyrouth", ar: "الجامعة اللبنانية، بيروت" }, text: { fr: "Missions pédagogiques, administratives et sociales ; enseignement et coordination.", ar: "مهام تربوية وإدارية واجتماعية؛ تدريس وتنسيق." } },
+        { period: { fr: "2012 – 2014", ar: "2012 – 2014" }, role: { fr: "Secrétaire général du Dispositif National d’Évaluation", ar: "أمين عام المنظومة الوطنية للتقويم" }, org: { fr: "Ministère de l’Éducation et de l’Enseignement supérieur et Organisation internationale de la Francophonie (OIF)", ar: "وزارة التربية والتعليم العالي ومنظمة الفرنكوفونية الدولية" }, text: { fr: "Gestion administrative et enquêtes à l’échelle nationale.", ar: "التسيير الإداري وإجراء مسوح على المستوى الوطني." } },
+        { period: { fr: "2001 – 2005", ar: "2001 – 2005" }, role: { fr: "Directeur d’une école à programmes français", ar: "مدير مدرسة تعتمد البرامج الفرنسية" }, org: { fr: "Shouf National College (section française), Baakline", ar: "كلية الشوف الوطنية (القسم الفرنسي)، بعقلين" }, text: { fr: "Mise en place des programmes français ; principale réalisation : homologation de l’école primaire et du collège après avis favorable de l’AEFE.", ar: "إرساء البرامج الفرنسية؛ أبرز الإنجازات: نيل الاعتماد الرسمي للمرحلتين الابتدائية والمتوسطة بعد رأي إيجابي من وكالة التعليم الفرنسي في الخارج (AEFE)." } },
+        { period: { fr: "1996 – 2001", ar: "1996 – 2001" }, role: { fr: "Directeur d’une école à programmes libanais", ar: "مدير مدرسة تعتمد البرامج اللبنانية" }, org: { fr: "École Irfan de Hasbaya (établissement de 5 antennes, plus de 3 000 élèves)", ar: "مدرسة عرفان – حاصبيا (مؤسسة من 5 فروع وأكثر من 3000 تلميذ)" }, text: { fr: "Gestion administrative et pédagogique, animation des équipes, coordination de l’enseignement du français dans l’ensemble des antennes ; taux de réussite élevés aux examens nationaux.", ar: "التسيير الإداري والتربوي، وتنشيط الفرق التربوية، وتنسيق تعليم الفرنسية في مختلف الفروع؛ نسب نجاح مرتفعة في الامتحانات الرسمية." } }
       ]
     },
     {
@@ -291,10 +293,11 @@ window.SITE = {
       ]
     },
     {
-      group: { fr: "Numérique éducatif et formation", ar: "التقنيات الرقمية والتكوين" },
+      group: { fr: "Numérique éducatif et formation", ar: "التقنيات الرقمية والتدريب" },
       items: [
-        { period: { fr: "AUF – UL", ar: "AUF – الجامعة اللبنانية" }, role: { fr: "Référent numérique accrédité", ar: "مرجع رقمي معتمد" }, org: { fr: "Agence universitaire de la Francophonie et Université Libanaise", ar: "الوكالة الجامعية للفرنكوفونية والجامعة اللبنانية" }, text: { fr: "Animation de sessions de formation sur l’usage du numérique dans l’enseignement et l’évaluation, pour les enseignants de l’Université Libanaise (seule université publique du pays, plus de 80 000 étudiants et 5 000 professeurs).", ar: "تنشيط دورات تدريبية لأساتذة الجامعة اللبنانية (الجامعة الرسمية الوحيدة في البلد، وفيها أكثر من 80 ألف طالب و5000 أستاذ) حول توظيف التقنيات الرقمية في التعليم والتقويم." } },
-        { period: { fr: "1996 – 2001", ar: "1996 – 2001" }, role: { fr: "Formateur des enseignants", ar: "مكوّن للمعلمين" }, org: { fr: "École Normale de Hasbaya", ar: "دار المعلمين – حاصبيا" }, text: { fr: "Formation initiale et continue des enseignants du secteur public ; accompagnement des stages sur le terrain.", ar: "تكوين أساسي ومستمر لمعلمي القطاع الرسمي؛ مواكبة التدريب الميداني." } }
+        { period: { fr: "AUF – UL", ar: "AUF – الجامعة اللبنانية" }, role: { fr: "Formateur et référent numérique accrédité", ar: "مدرّب وخبير مرجعي معتمد في التعليم الرقمي" }, org: { fr: "Agence universitaire de la Francophonie et Université Libanaise", ar: "الوكالة الجامعية للفرنكوفونية والجامعة اللبنانية" }, text: { fr: "Référent numérique dans deux projets régionaux de l’AUF, après avoir suivi leurs formations de formateurs : « Accélération de la transition numérique de l’enseignement supérieur au Moyen-Orient » (animation d’un atelier en ligne sur la classe inversée, 18-22 décembre 2023), puis « Intégration pédagogique et prospective de l’IA dans l’enseignement supérieur au Moyen-Orient » (à partir de 2025). Animation de sessions de formation sur l’usage du numérique dans l’enseignement et l’évaluation, pour les enseignants de l’Université Libanaise (seule université publique du pays, plus de 80 000 étudiants et 5 000 professeurs).", ar: "خبير مرجعي في مشروعين إقليميين للوكالة الجامعية للفرنكوفونية، بعد متابعة الدورات المخصّصة لتدريب المدرّبين فيهما: «تسريع التحوّل الرقمي في التعليم العالي في الشرق الأوسط» (تنشيط ورشة عن بُعد حول الصف المعكوس، 18-22 كانون الأول 2023)، ثم «الإدماج التربوي والاستشرافي للذكاء الاصطناعي في التعليم العالي في الشرق الأوسط» (ابتداءً من 2025). تنشيط دورات تدريبية لأساتذة الجامعة اللبنانية (الجامعة الرسمية الوحيدة في البلد، وفيها أكثر من 80 ألف طالب و5000 أستاذ) حول توظيف التقنيات الرقمية في التعليم والتقويم." } },
+        { period: { fr: "2024 – 2025", ar: "2024 – 2025" }, role: { fr: "Expert associé pour un SPOC sur l’évaluation des apprentissages", ar: "خبير مشارك في مقرّر إلكتروني (SPOC) حول تقويم التعلّمات" }, org: { fr: "Agence universitaire de la Francophonie, programme APPRENDRE", ar: "الوكالة الجامعية للفرنكوفونية، برنامج APPRENDRE" }, text: { fr: "Contribution à la contextualisation des modules, puis accompagnement de la première cohorte libanaise, en lien avec le CRDP.", ar: "المساهمة في تكييف الوحدات مع السياق اللبناني، ثم مواكبة الدفعة اللبنانية الأولى، بالتنسيق مع المركز التربوي للبحوث والإنماء." } },
+        { period: { fr: "1996 – 2001", ar: "1996 – 2001" }, role: { fr: "Formateur des enseignants", ar: "مدرّب للمعلمين" }, org: { fr: "École Normale de Hasbaya", ar: "دار المعلمين – حاصبيا" }, text: { fr: "Formation initiale et continue des enseignants du secteur public ; accompagnement des stages sur le terrain.", ar: "إعداد أساسي وتدريب مستمر لمعلمي القطاع الرسمي؛ مواكبة التطبيق الميداني." } }
       ]
     },
     {
@@ -308,7 +311,10 @@ window.SITE = {
   ],
 
   training: [
-    { year: "2010", text: { fr: "CIEP (France) — Évaluation et certification (3 semaines)", ar: "CIEP (فرنسا) — التقويم والاعتماد (3 أسابيع)" } },
+    { year: "2025", text: { fr: "Agence universitaire de la Francophonie (AUF) — Intégration de l’intelligence artificielle dans l’enseignement supérieur au Moyen-Orient : 4 semaines en ligne (19 octobre-13 novembre 2025), puis regroupement régional à Beyrouth (1er-5 décembre 2025)", ar: "الوكالة الجامعية للفرنكوفونية (AUF) — إدماج الذكاء الاصطناعي في التعليم العالي في الشرق الأوسط: أربعة أسابيع عن بُعد (19 تشرين الأول - 13 تشرين الثاني 2025)، ثم لقاء إقليمي حضوري في بيروت (1-5 كانون الأول 2025)" } },
+    { year: "2023", text: { fr: "Agence universitaire de la Francophonie (AUF) — Atelier de formation de formateurs sur la classe inversée (27-31 mars 2023)", ar: "الوكالة الجامعية للفرنكوفونية (AUF) — ورشة لتدريب المدرّبين حول الصف المعكوس (27-31 آذار 2023)" } },
+    { year: "2023", text: { fr: "Université Saint-Joseph de Beyrouth, Mission de pédagogie universitaire — Atelier « Évaluation des compétences » (26 janvier 2023)", ar: "جامعة القديس يوسف في بيروت، بعثة البيداغوجيا الجامعية — ورشة «تقويم الكفايات» (26 كانون الثاني 2023)" } },
+    { year: "2010", text: { fr: "CIEP (France) — Évaluation et certification (3 semaines)", ar: "CIEP (فرنسا) — التقويم ومنح الشهادات (3 أسابيع)" } },
     { year: "2010", text: { fr: "CCIP (France) — Enseigner et évaluer le FOS (3 semaines)", ar: "CCIP (فرنسا) — تدريس وتقويم الفرنسية للأغراض المهنية FOS (3 أسابيع)" } },
     { year: "2004", text: { fr: "CIEP (France) — Projet d’établissement (1 mois)", ar: "CIEP (فرنسا) — المشروع المؤسسي (شهر)" } },
     { year: "2003", text: { fr: "CIEP (France) — Didactique du FLE, FLS, FOS (1 mois)", ar: "CIEP (فرنسا) — ديداكتيك FLE وFLS وFOS (شهر)" } },
@@ -352,7 +358,7 @@ window.SITE = {
   /* Exemple :
      { date: "2026-11-02", title: { fr: "Titre", ar: "العنوان" }, text: { fr: "…", ar: "…" } } */
   news: [
-    { date: "2026-01", title: { fr: "Parution d’un chapitre sur quarante ans d’évolution de l’évaluation au Liban", ar: "صدور فصل حول أربعين عامًا من تطوّر التقويم في لبنان" }, text: { fr: "Avec Patricia Azoury, dans Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).", ar: "بالاشتراك مع باتريسيا عزوري، في كتاب «التقويم في التربية والتكوين: ركائز وآفاق» (منشورات ADMEE)." } },
+    { date: "2026-01", title: { fr: "Parution d’un chapitre sur quarante ans d’évolution de l’évaluation au Liban", ar: "صدور فصل حول أربعين عامًا من تطوّر التقويم في لبنان" }, text: { fr: "Avec Patricia Azoury, dans Évaluation en éducation et formation : Ancrages et perspectives (Les Presses de l’ADMEE).", ar: "بالاشتراك مع باتريسيا عزوري، في كتاب «التقويم في التربية والتدريب: ركائز وآفاق» (منشورات ADMEE)." } },
 {
   date: "2026-11",
 image: "carte-journee-nationale-2026.jpg",
@@ -361,8 +367,8 @@ image: "carte-journee-nationale-2026.jpg",
     ar: "اللقاء العلمي السنوي للفرع اللبناني في ADMEE-Europe – 5 كانون الأول (ديسمبر) 2026"
   },
   text: {
-    fr: "La section libanaise de l’ADMEE-Europe tiendra sa Journée nationale le samedi 5 décembre 2026, de 9 h à 13 h, à l’Auditorium Jean El Hawa de l’Université Saint-Esprit de Kaslik (USEK), sur le thème « Penser les feedbacks à l’ère de l’IA générative : une équation complexe à résoudre ». Je suis heureux de participer à son organisation, en collaboration avec l’Institut français du Liban.",
-    ar: "يُقام اللقاء العلمي السنوي للفرع اللبناني في ADMEE-Europe يوم السبت 5 كانون الأول (ديسمبر) 2026، من الساعة 9:00 إلى 13:00، في قاعة جان الحوّا في جامعة الروح القدس – الكسليك (USEK)، حول موضوع: «التفكير في التغذية الراجعة في عصر الذكاء الاصطناعي التوليدي: معادلة معقّدة تنتظر الحلّ». يسعدني أن أشارك في تنظيمه، بالتعاون مع المعهد الفرنسي في لبنان."
+    fr: "La section libanaise de l’ADMEE-Europe a tenu sa Journée nationale le samedi 5 décembre 2026, de 9 h à 13 h, à l’Auditorium Jean El Hawa de l’Université Saint-Esprit de Kaslik (USEK), sur le thème « Penser les feedbacks à l’ère de l’IA générative : une équation complexe à résoudre ». J’ai eu le plaisir de participer à son organisation, en collaboration avec l’Institut français du Liban.",
+    ar: "عُقد اللقاء العلمي السنوي للفرع اللبناني في ADMEE-Europe يوم السبت 5 كانون الأول (ديسمبر) 2026، من الساعة 9:00 إلى 13:00، في قاعة جان الحوّا في جامعة الروح القدس – الكسليك (USEK)، حول موضوع: «التفكير في التغذية الراجعة في عصر الذكاء الاصطناعي التوليدي: معادلة معقّدة تنتظر الحلّ». وقد سرّني أن أشارك في تنظيمه، بالتعاون مع المعهد الفرنسي في لبنان."
   }
 }
   ]

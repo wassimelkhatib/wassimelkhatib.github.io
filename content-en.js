@@ -37,7 +37,7 @@
     write: "Send an email",
     present: "present",
     cl: { pro: "Work email", perso: "Personal email", landline: "Landline", mobile: "Mobile", postal: "Postal address", show: "Show" },
-    updated: "Site updated in November 2026",
+    updated: "Site updated in December 2026",
     profiles: "Academic profiles",
     types: {
       article: "Journal articles",
@@ -60,7 +60,7 @@
 
   S.about.en = [
     "I am a Full Professor of Education Sciences at the Lebanese University (Faculty of Education). My work focuses on the design of curricula and competency frameworks, on assessment (of learning, programmes and teaching) and on teacher education.",
-    "I hold a PhD in Education Sciences from Aix-Marseille I University (2009, highest honours with the jury’s congratulations); my thesis dealt with the implementation of a competency-based approach to French language learning in Lebanon. I was Dean of the Faculty of Education – Branch 1 (2017-2019), Secretary General of the National Assessment System (2012-2014), and took part in drafting the new Lebanese national curriculum (2022-2026).",
+    "I hold a PhD in Education Sciences from Aix-Marseille I University (2009, highest honours with the jury’s congratulations); my thesis dealt with the implementation of a competency-based approach to French language learning in Lebanon. I was Director of the Faculty of Education – Branch 1 (2017-2019), Secretary General of the National Assessment System (2012-2014), and took part in drafting the new Lebanese national curriculum (2022-2026).",
     "I am the first delegate of ADMEE-Lebanon, the Lebanese section of the Association for the Development of Assessment Methodologies in Education."
   ];
 
@@ -78,6 +78,7 @@
   /* ---------- Communications ---------- */
   var T = S.talks;
   var tl = [
+    ["Ouarzazate, Maroc", "Ouarzazate, Morocco", "27-29 January 2027 (upcoming)"],
     ["Université du Luxembourg", "University of Luxembourg", "8-10 January 2025"],
     ["Braga, Portugal", "Braga, Portugal", "24-26 January 2024"],
     ["Mons, Belgique", "Mons, Belgium", "3-5 April 2023"],
@@ -116,18 +117,22 @@
   /* ---------- Parcours : fonctions ---------- */
   var G = S.positions;
   en(G[0].group, "Higher education and research");
-  en(G[0].items[0].period, "2014 – present");
-  en(G[0].items[0].role, "Full Professor of Education Sciences");
-  en(G[0].items[0].org, "Lebanese University, Faculty of Education");
-  en(G[0].items[0].text, "Teaching in several programmes, research and research supervision; coordinator of the master’s in Pedagogical Supervision (2015-2017).");
-  en(G[0].items[1].period, "2009 – 2014");
-  en(G[0].items[1].role, "Part-time Professor of Education Sciences");
-  en(G[0].items[1].org, "Lebanese University; Saint-Joseph University");
-  en(G[0].items[1].text, "Teaching (university diploma in higher-education pedagogy, master’s, doctorate), design of programmes and competency frameworks, teacher training; faculty representative.");
+  en(G[0].items[0].period, "2026");
+  en(G[0].items[0].role, "Member of the Lebanese team of a French-Lebanese research project on the “6 Cs”");
+  en(G[0].items[0].org, "PHC CEDRE programme — Institute for Research on Education (IREDU), Université Bourgogne Europe, Dijon");
+  en(G[0].items[0].text, "Project on the definitions, representations and assessment of transversal competencies at university: lessons from a Lebanon-France comparison on the “6 Cs”.");
+  en(G[0].items[1].period, "2014 – present");
+  en(G[0].items[1].role, "Full Professor of Education Sciences");
+  en(G[0].items[1].org, "Lebanese University, Faculty of Education");
+  en(G[0].items[1].text, "Teaching in several programmes, research and research supervision; coordinator of the master’s in Pedagogical Supervision (2015-2017).");
+  en(G[0].items[2].period, "2009 – 2014");
+  en(G[0].items[2].role, "Part-time Professor of Education Sciences");
+  en(G[0].items[2].org, "Lebanese University; Saint-Joseph University");
+  en(G[0].items[2].text, "Teaching (university diploma in higher-education pedagogy, master’s, doctorate), design of programmes and competency frameworks, teacher training; faculty representative.");
 
   en(G[1].group, "Leadership and governance");
   en(G[1].items[0].period, "2017 – 2019");
-  en(G[1].items[0].role, "Dean of the Faculty of Education – Branch 1");
+  en(G[1].items[0].role, "Director of the Faculty of Education – Branch 1");
   en(G[1].items[0].org, "Lebanese University, Beirut");
   en(G[1].items[0].text, "Pedagogical, administrative and social duties; teaching and coordination.");
   en(G[1].items[1].period, "2012 – 2014");
@@ -163,13 +168,17 @@
 
   en(G[3].group, "Educational technology and training");
   en(G[3].items[0].period, "AUF – LU");
-  en(G[3].items[0].role, "Accredited digital referent");
+  en(G[3].items[0].role, "Trainer and accredited digital referent");
   en(G[3].items[0].org, "Agence universitaire de la Francophonie and Lebanese University");
-  en(G[3].items[0].text, "Leading training sessions on the use of digital technology in teaching and assessment for Lebanese University teachers (the country’s only public university, with over 80,000 students and 5,000 professors).");
-  en(G[3].items[1].period, "1996 – 2001");
-  en(G[3].items[1].role, "Teacher trainer");
-  en(G[3].items[1].org, "Teacher Training College of Hasbaya");
-  en(G[3].items[1].text, "Initial and in-service training of public-sector teachers; supervision of field placements.");
+  en(G[3].items[0].text, "Digital referent in two AUF regional projects, after completing their train-the-trainer programmes: “Accelerating the digital transition of higher education in the Middle East” (led an online workshop on the flipped classroom, 18-22 December 2023), then “Pedagogical and forward-looking integration of AI in higher education in the Middle East” (from 2025). Leading training sessions on the use of digital technology in teaching and assessment for Lebanese University teachers (the country’s only public university, with over 80,000 students and 5,000 professors).");
+  en(G[3].items[1].period, "2024 – 2025");
+  en(G[3].items[1].role, "Associate expert for a SPOC on the assessment of learning");
+  en(G[3].items[1].org, "Agence universitaire de la Francophonie, APPRENDRE programme");
+  en(G[3].items[1].text, "Contributed to adapting the modules to the Lebanese context, then supported the first Lebanese cohort, in liaison with the CERD.");
+  en(G[3].items[2].period, "1996 – 2001");
+  en(G[3].items[2].role, "Teacher trainer");
+  en(G[3].items[2].org, "Teacher Training College of Hasbaya");
+  en(G[3].items[2].text, "Initial and in-service training of public-sector teachers; supervision of field placements.");
 
   en(G[4].group, "School teaching and French as a foreign language");
   en(G[4].items[0].period, "2005 – 2014");
@@ -187,6 +196,9 @@
 
   /* ---------- Formations ---------- */
   var tr = [
+    "Agence universitaire de la Francophonie (AUF) — Integrating artificial intelligence into higher education in the Middle East: 4 weeks online (19 October-13 November 2025), followed by a regional training week in Beirut (1-5 December 2025)",
+    "Agence universitaire de la Francophonie (AUF) — Train-the-trainer workshop on the flipped classroom (27-31 March 2023)",
+    "Saint-Joseph University of Beirut, Mission de pédagogie universitaire — Workshop “Assessment of competencies” (26 January 2023)",
     "CIEP (France) — Assessment and certification (3 weeks)",
     "CCIP (France) — Teaching and assessing FOS (3 weeks)",
     "CIEP (France) — School development plan (1 month)",
@@ -217,5 +229,5 @@
   }
 if (S.news && S.news[1]) {
   en(S.news[1].title, "ADMEE-Lebanon National Day – December 5, 2026");
-  en(S.news[1].text, "The Lebanese section of ADMEE-Europe will hold its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme is: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I am delighted to take part in organizing it, in collaboration with the Institut français du Liban.");
+  en(S.news[1].text, "The Lebanese section of ADMEE-Europe held its National Day on Saturday, December 5, 2026, from 9:00 am to 1:00 pm, at the Jean El Hawa Auditorium, Holy Spirit University of Kaslik (USEK). The theme was: “Rethinking feedback in the age of generative AI: a complex equation to solve”. I was delighted to take part in organising it, in collaboration with the Institut français du Liban.");
 }})();
