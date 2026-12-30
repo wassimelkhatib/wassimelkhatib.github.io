@@ -60,7 +60,7 @@
 
   S.about.en = [
     "I am a Full Professor of Education Sciences at the Lebanese University (Faculty of Education). My work focuses on the design of curricula and competency frameworks, on assessment (of learning, programmes and teaching) and on teacher education.",
-    "I hold a PhD in Education Sciences from Aix-Marseille I University (2009, highest honours with the jury’s congratulations); my thesis dealt with the implementation of a competency-based approach to French language learning in Lebanon. I was Director of the Faculty of Education – Branch 1 (2017-2019), Secretary General of the National Assessment System (2012-2014), and took part in drafting the new Lebanese national curriculum (2022-2026).",
+    "I hold a PhD in Education Sciences from Aix-Marseille I University (2009, highest honours with the jury’s congratulations); my thesis dealt with the implementation of a competency-based approach to French language learning in Lebanon. I was Director of the Faculty of Education – Branch 1 (2017-2019), and Secretary General of the National Assessment System (2012-2014); since 2022, I have served on the committees drafting the new Lebanese national curriculum.",
     "I am the first delegate of ADMEE-Lebanon, the Lebanese section of the Association for the Development of Assessment Methodologies in Education, and a member of the National Association of Teachers of French in Lebanon (ANEFL)."
   ];
 
@@ -148,7 +148,7 @@
   en(G[1].items[3].text, "Administrative and pedagogical management, leadership of teaching teams, coordination of French teaching across all branches; high pass rates in national examinations.");
 
   en(G[2].group, "Curricula, competency frameworks and quality assurance");
-  en(G[2].items[0].period, "2022 – 2026");
+  en(G[2].items[0].period, "2022 – present");
   en(G[2].items[0].role, "Design of the new Lebanese national curriculum");
   en(G[2].items[0].org, "Centre for Educational Research and Development (CERD), Beirut");
   en(G[2].items[0].text, "Member of the planning committee and of the committee drafting the new Curriculum Framework; member of the committees writing the papers on the competency-based approach and on assessment policy (two of the eleven documents supplementing the Framework).");
@@ -218,7 +218,7 @@
   en(RO[2].name, "Lebanese Association for Educational Studies (LAES)");
   en(RO[2].text, "Member of the association.");
   en(RO[3].name, "Centre for Educational Research and Development (CERD)");
-  en(RO[3].text, "Participation in national curriculum design committees (1996-1997; 2022-2026).");
+  en(RO[3].text, "Participation in national curriculum design committees (1996-1997; since 2022).");
 
   en(S.languages.langs, "Arabic (native) · French (bilingual) · English (intermediate)");
   en(S.languages.tools, "Word, PowerPoint, Moodle, Google Classroom, Zoom.");

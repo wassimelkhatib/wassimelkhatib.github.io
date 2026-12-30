@@ -142,12 +142,12 @@ window.SITE = {
   about: {
     fr: [
       "Professeur titulaire en Sciences de l’Éducation à l’Université Libanaise (Faculté de Pédagogie), je mène des travaux sur l’élaboration des curricula et des référentiels de compétences, sur l’évaluation (des apprentissages, des programmes et des enseignements) et sur la formation des enseignants.",
-      "Docteur en Sciences de l’Éducation de l’Université Aix-Marseille I (2009, mention très honorable avec félicitations du jury), j’ai consacré ma thèse à la mise en place d’une approche par compétences dans l’apprentissage du français au Liban. J’ai dirigé la Faculté de Pédagogie – Section 1 (2017-2019), exercé comme secrétaire général du Dispositif National d’Évaluation (2012-2014) et participé à l’élaboration du nouveau curriculum national libanais (2022-2026).",
+      "Docteur en Sciences de l’Éducation de l’Université Aix-Marseille I (2009, mention très honorable avec félicitations du jury), j’ai consacré ma thèse à la mise en place d’une approche par compétences dans l’apprentissage du français au Liban. J’ai dirigé la Faculté de Pédagogie – Section 1 (2017-2019), exercé comme secrétaire général du Dispositif National d’Évaluation (2012-2014) et je participe, depuis 2022, aux commissions d’élaboration du nouveau curriculum national libanais.",
       "Je suis premier délégué de l’ADMEE-Liban, section libanaise de l’Association pour le Développement des Méthodologies d’Évaluation en Éducation, et membre de l’Association nationale des enseignants de français du Liban (ANEFL)."
     ],
     ar: [
       "أنا بروفيسور في علوم التربية في الجامعة اللبنانية (كلية التربية). تتناول أعمالي بناء المناهج ومرجعيات الكفايات، والتقويم (تقويم التعلّمات والبرامج والتدريس)، وتدريب المعلمين.",
-      "حصلتُ على دكتوراه في علوم التربية من جامعة إكس – مرسيليا الأولى (2009، بتقدير مشرّف جدًا مع تهنئة لجنة المناقشة)، وخصّصتُ أطروحتي لإرساء المقاربة بالكفايات في تعلّم اللغة الفرنسية في لبنان. توليتُ إدارة كلية التربية – الفرع الأول (2017-2019)، وعملتُ أمينًا عامًا للمنظومة الوطنية للتقويم (2012-2014)، وشاركتُ في إعداد المنهج الوطني اللبناني الجديد (2022-2026).",
+      "حصلتُ على دكتوراه في علوم التربية من جامعة إكس – مرسيليا الأولى (2009، بتقدير مشرّف جدًا مع تهنئة لجنة المناقشة)، وخصّصتُ أطروحتي لإرساء المقاربة بالكفايات في تعلّم اللغة الفرنسية في لبنان. توليتُ إدارة كلية التربية – الفرع الأول (2017-2019)، وعملتُ أمينًا عامًا للمنظومة الوطنية للتقويم (2012-2014)، وأشارك منذ عام 2022 في لجان إعداد المنهج الوطني اللبناني الجديد.",
       "أنا المندوب الأول لـ ADMEE-لبنان، الفرع اللبناني للجمعية من أجل تطوير منهجيات التقويم في التربية، وعضو في الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL)."
     ]
   },
@@ -285,7 +285,7 @@ window.SITE = {
     {
       group: { fr: "Curricula, référentiels et assurance qualité", ar: "المناهج والمرجعيات وضمان الجودة" },
       items: [
-        { period: { fr: "2022 – 2026", ar: "2022 – 2026" }, role: { fr: "Élaboration du nouveau curriculum national libanais", ar: "إعداد المنهج الوطني اللبناني الجديد" }, org: { fr: "Centre de recherche et de développement pédagogiques (CRDP), Beyrouth", ar: "المركز التربوي للبحوث والإنماء، بيروت" }, text: { fr: "Membre de la commission de planification et de la commission de rédaction du Cadre du nouveau curriculum ; membre des commissions chargées des « papiers » sur l’approche par compétences et sur la politique de l’évaluation (deux des onze documents complétant le Cadre).", ar: "عضو في لجنة التخطيط ولجنة صياغة إطار المنهج الجديد؛ وعضو في لجنتَي إعداد الورقتين المتعلقتين بالمقاربة بالكفايات وبسياسة التقويم (من أصل إحدى عشرة ورقة تكمّل الإطار)." } },
+        { period: { fr: "2022 – présent", ar: "2022 – حتى اليوم" }, role: { fr: "Élaboration du nouveau curriculum national libanais", ar: "إعداد المنهج الوطني اللبناني الجديد" }, org: { fr: "Centre de recherche et de développement pédagogiques (CRDP), Beyrouth", ar: "المركز التربوي للبحوث والإنماء، بيروت" }, text: { fr: "Membre de la commission de planification et de la commission de rédaction du Cadre du nouveau curriculum ; membre des commissions chargées des « papiers » sur l’approche par compétences et sur la politique de l’évaluation (deux des onze documents complétant le Cadre).", ar: "عضو في لجنة التخطيط ولجنة صياغة إطار المنهج الجديد؛ وعضو في لجنتَي إعداد الورقتين المتعلقتين بالمقاربة بالكفايات وبسياسة التقويم (من أصل إحدى عشرة ورقة تكمّل الإطار)." } },
         { period: { fr: "2023", ar: "2023" }, role: { fr: "Évaluation de programmes", ar: "تقويم البرامج" }, org: { fr: "Université Saint-Joseph, Beyrouth", ar: "جامعة القديس يوسف، بيروت" }, text: { fr: "Accompagnement des facultés pour la mise en place de l’évaluation des programmes, dans le cadre de l’assurance qualité et de l’accréditation.", ar: "مواكبة الكليات في إرساء تقويم البرامج ضمن مسار ضمان الجودة والاعتماد." } },
         { period: { fr: "2014", ar: "2014" }, role: { fr: "Élaboration de référentiels de compétences", ar: "إعداد مرجعيات الكفايات" }, org: { fr: "Université Saint-Joseph, Beyrouth", ar: "جامعة القديس يوسف، بيروت" }, text: { fr: "Accompagnement des facultés dans l’élaboration de référentiels fondés sur l’approche par compétences.", ar: "مواكبة الكليات في إعداد مرجعيات قائمة على المقاربة بالكفايات." } },
         { period: { fr: "1996 – 1997", ar: "1996 – 1997" }, role: { fr: "Élaboration des nouveaux curricula au Liban", ar: "إعداد المناهج اللبنانية الجديدة" }, org: { fr: "CRDP, Beyrouth", ar: "المركز التربوي للبحوث والإنماء، بيروت" }, text: { fr: "Membre des commissions chargées des curricula de français des cycles 2 et 3.", ar: "عضو في لجنتَي إعداد منهج اللغة الفرنسية للحلقتين الثانية والثالثة." } }
@@ -342,7 +342,7 @@ window.SITE = {
     },
     {
       name: { fr: "Centre de recherche et de développement pédagogiques (CRDP)", ar: "المركز التربوي للبحوث والإنماء (CRDP)" },
-      text: { fr: "Participation aux commissions d’élaboration des curricula nationaux (1996-1997 ; 2022-2026).", ar: "المشاركة في لجان إعداد المناهج الوطنية (1996-1997؛ 2022-2026)." },
+      text: { fr: "Participation aux commissions d’élaboration des curricula nationaux (1996-1997 ; depuis 2022).", ar: "المشاركة في لجان إعداد المناهج الوطنية (1996-1997؛ ومنذ عام 2022)." },
       url: ""
     }
   ],
