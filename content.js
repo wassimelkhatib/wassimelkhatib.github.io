@@ -332,7 +332,7 @@ window.SITE = {
     },
     {
       name: { fr: "Association nationale des enseignants de français du Liban (ANEFL)", ar: "الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL)" },
-      text: { fr: "Membre de l’association.", ar: "عضو في الجمعية." },
+      text: { fr: "Membre de l’association ; animation d’ateliers de formation continue pour les enseignants (2026).", ar: "عضو في الجمعية؛ تنشيط ورش للتدريب المستمر للمعلمين (2026)." },
       url: ""
     },
     {
@@ -383,8 +383,8 @@ window.SITE = {
     ar: "ورشة تدريبية عن بُعد مع ANEFL – 28 و29 كانون الأول (ديسمبر) 2026"
   },
   text: {
-    fr: "J’anime pour l’Association nationale des enseignants de français du Liban (ANEFL) un atelier de formation en ligne intitulé « Intégrer les compétences du XXIᵉ siècle dans le développement professionnel des enseignants », les lundi 28 et mardi 29 décembre 2026, de 18 h à 20 h (heure de Beyrouth), sur Zoom. Inscription en ligne jusqu’au 28 décembre à 14 h : forms.gle/Y2xnjpyfhjnAtsN66",
-    ar: "أقدّم مع الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL) ورشة تدريبية عن بُعد بعنوان «إدماج كفايات القرن الحادي والعشرين في التطوير المهني للمعلمين»، يومَي الاثنين 28 والثلاثاء 29 كانون الأول (ديسمبر) 2026، من الساعة 18:00 إلى 20:00 (بتوقيت بيروت)، عبر منصة Zoom. التسجيل عبر الإنترنت حتى الساعة 14:00 من يوم 28 كانون الأول: forms.gle/Y2xnjpyfhjnAtsN66"
+    fr: "J’ai animé pour l’Association nationale des enseignants de français du Liban (ANEFL) un atelier de formation en ligne intitulé « Intégrer les compétences du XXIᵉ siècle dans le développement professionnel des enseignants », les lundi 28 et mardi 29 décembre 2026, sur Zoom. Les participants y ont conçu un micro-dispositif de développement professionnel et pris un engagement à trois mois.",
+    ar: "قدّمتُ مع الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL) ورشة تدريبية عن بُعد بعنوان «إدماج كفايات القرن الحادي والعشرين في التطوير المهني للمعلمين»، يومَي الاثنين 28 والثلاثاء 29 كانون الأول (ديسمبر) 2026، عبر منصة Zoom. صمّم المشاركون خلالها مشروعًا مصغّرًا للتطوير المهني والتزموا بخطة عمل لثلاثة أشهر."
   }
 },
 {

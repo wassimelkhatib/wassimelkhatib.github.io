@@ -214,7 +214,7 @@
   en(RO[0].name, "ADMEE-Lebanon");
   en(RO[0].text, "First delegate of the Lebanese section of the Association for the Development of Assessment Methodologies in Education (ADMEE-Europe), a francophone research network on assessment.");
   en(RO[1].name, "National Association of Teachers of French in Lebanon (ANEFL)");
-  en(RO[1].text, "Member of the association.");
+  en(RO[1].text, "Member of the association; facilitation of in-service training workshops for teachers (2026).");
   en(RO[2].name, "Lebanese Association for Educational Studies (LAES)");
   en(RO[2].text, "Member of the association.");
   en(RO[3].name, "Centre for Educational Research and Development (CERD)");
@@ -235,7 +235,7 @@ if (S.news && S.news[0]) {
 }
 if (S.news && S.news[1]) {
   en(S.news[1].title, "ANEFL online workshop – December 28 and 29, 2026");
-  en(S.news[1].text, "For the National Association of Teachers of French in Lebanon (ANEFL), I am leading an online training workshop entitled “Integrating 21st-century skills into teachers’ professional development”, on Monday 28 and Tuesday 29 December 2026, from 6:00 pm to 8:00 pm (Beirut time), on Zoom. Online registration until 2:00 pm on 28 December: forms.gle/Y2xnjpyfhjnAtsN66");
+  en(S.news[1].text, "For the National Association of Teachers of French in Lebanon (ANEFL), I led an online training workshop entitled “Integrating 21st-century skills into teachers’ professional development”, on Monday 28 and Tuesday 29 December 2026, on Zoom. Participants designed a small-scale professional development project and made a three-month commitment.");
 }
 if (S.news && S.news[2]) {
   en(S.news[2].title, "Research stay at IREDU, Dijon – December 2026");
