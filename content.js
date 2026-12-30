@@ -22,7 +22,7 @@ window.SITE = {
       ar: "المناهج ومرجعيات الكفايات · التقويم · تدريب المعلمين"
     },
     initials: "WK",       // lettres du monogramme (si pas de photo)
-    photo: "photo.jpg",            // ex. "photo.jpg" (déposez l'image à côté de index.html). Vide = monogramme.
+    photo: "photo.jpg?v=20261230d",            // ex. "photo.jpg" (déposez l'image à côté de index.html). Vide = monogramme.
     email: "wassim.khatib@ul.edu.lb",
     /* Coordonnées masquées au chargement (encodées en base64) : le visiteur clique sur « Afficher ».
        Cela évite que les robots de spam les récupèrent. Pour en changer : encodez le texte sur base64encode.org */
