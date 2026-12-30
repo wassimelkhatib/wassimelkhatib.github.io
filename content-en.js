@@ -61,7 +61,7 @@
   S.about.en = [
     "I am a Full Professor of Education Sciences at the Lebanese University (Faculty of Education). My work focuses on the design of curricula and competency frameworks, on assessment (of learning, programmes and teaching) and on teacher education.",
     "I hold a PhD in Education Sciences from Aix-Marseille I University (2009, highest honours with the jury’s congratulations); my thesis dealt with the implementation of a competency-based approach to French language learning in Lebanon. I was Director of the Faculty of Education – Branch 1 (2017-2019), Secretary General of the National Assessment System (2012-2014), and took part in drafting the new Lebanese national curriculum (2022-2026).",
-    "I am the first delegate of ADMEE-Lebanon, the Lebanese section of the Association for the Development of Assessment Methodologies in Education."
+    "I am the first delegate of ADMEE-Lebanon, the Lebanese section of the Association for the Development of Assessment Methodologies in Education, and a member of the National Association of Teachers of French in Lebanon (ANEFL)."
   ];
 
   /* ---------- Recherche ---------- */
@@ -213,10 +213,12 @@
   var RO = S.roles;
   en(RO[0].name, "ADMEE-Lebanon");
   en(RO[0].text, "First delegate of the Lebanese section of the Association for the Development of Assessment Methodologies in Education (ADMEE-Europe), a francophone research network on assessment.");
-  en(RO[1].name, "Lebanese Association for Educational Studies (LAES)");
+  en(RO[1].name, "National Association of Teachers of French in Lebanon (ANEFL)");
   en(RO[1].text, "Member of the association.");
-  en(RO[2].name, "Centre for Educational Research and Development (CERD)");
-  en(RO[2].text, "Participation in national curriculum design committees (1996-1997; 2022-2026).");
+  en(RO[2].name, "Lebanese Association for Educational Studies (LAES)");
+  en(RO[2].text, "Member of the association.");
+  en(RO[3].name, "Centre for Educational Research and Development (CERD)");
+  en(RO[3].text, "Participation in national curriculum design committees (1996-1997; 2022-2026).");
 
   en(S.languages.langs, "Arabic (native) · French (bilingual) · English (intermediate)");
   en(S.languages.tools, "Word, PowerPoint, Moodle, Google Classroom, Zoom.");

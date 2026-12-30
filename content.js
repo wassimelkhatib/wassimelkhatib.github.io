@@ -143,12 +143,12 @@ window.SITE = {
     fr: [
       "Professeur titulaire en Sciences de l’Éducation à l’Université Libanaise (Faculté de Pédagogie), je mène des travaux sur l’élaboration des curricula et des référentiels de compétences, sur l’évaluation (des apprentissages, des programmes et des enseignements) et sur la formation des enseignants.",
       "Docteur en Sciences de l’Éducation de l’Université Aix-Marseille I (2009, mention très honorable avec félicitations du jury), j’ai consacré ma thèse à la mise en place d’une approche par compétences dans l’apprentissage du français au Liban. J’ai dirigé la Faculté de Pédagogie – Section 1 (2017-2019), exercé comme secrétaire général du Dispositif National d’Évaluation (2012-2014) et participé à l’élaboration du nouveau curriculum national libanais (2022-2026).",
-      "Je suis premier délégué de l’ADMEE-Liban, section libanaise de l’Association pour le Développement des Méthodologies d’Évaluation en Éducation."
+      "Je suis premier délégué de l’ADMEE-Liban, section libanaise de l’Association pour le Développement des Méthodologies d’Évaluation en Éducation, et membre de l’Association nationale des enseignants de français du Liban (ANEFL)."
     ],
     ar: [
       "أنا بروفيسور في علوم التربية في الجامعة اللبنانية (كلية التربية). تتناول أعمالي بناء المناهج ومرجعيات الكفايات، والتقويم (تقويم التعلّمات والبرامج والتدريس)، وتدريب المعلمين.",
       "حصلتُ على دكتوراه في علوم التربية من جامعة إكس – مرسيليا الأولى (2009، بتقدير مشرّف جدًا مع تهنئة لجنة المناقشة)، وخصّصتُ أطروحتي لإرساء المقاربة بالكفايات في تعلّم اللغة الفرنسية في لبنان. توليتُ إدارة كلية التربية – الفرع الأول (2017-2019)، وعملتُ أمينًا عامًا للمنظومة الوطنية للتقويم (2012-2014)، وشاركتُ في إعداد المنهج الوطني اللبناني الجديد (2022-2026).",
-      "أنا المندوب الأول لـ ADMEE-لبنان، الفرع اللبناني للجمعية من أجل تطوير منهجيات التقويم في التربية."
+      "أنا المندوب الأول لـ ADMEE-لبنان، الفرع اللبناني للجمعية من أجل تطوير منهجيات التقويم في التربية، وعضو في الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL)."
     ]
   },
 
@@ -329,6 +329,11 @@ window.SITE = {
       name: { fr: "ADMEE-Liban", ar: "ADMEE-لبنان" },
       text: { fr: "Premier délégué de la section libanaise de l’Association pour le Développement des Méthodologies d’Évaluation en Éducation (ADMEE-Europe), réseau francophone de recherche sur l’évaluation.", ar: "المندوب الأول للفرع اللبناني للجمعية من أجل تطوير منهجيات التقويم في التربية (ADMEE-Europe)، وهي شبكة ناطقة بالفرنسية للبحث في التقويم." },
       url: "https://www.admee.org"
+    },
+    {
+      name: { fr: "Association nationale des enseignants de français du Liban (ANEFL)", ar: "الجمعية الوطنية لمعلّمي اللغة الفرنسية في لبنان (ANEFL)" },
+      text: { fr: "Membre de l’association.", ar: "عضو في الجمعية." },
+      url: ""
     },
     {
       name: { fr: "Lebanese Association for Educational Studies (LAES)", ar: "الجمعية اللبنانية للدراسات التربوية (LAES)" },
